@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: aegisscam-api
+    runtime: docker
+    dockerfilePath: ./docker/backend.Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: USE_IN_MEMORY_CACHE_FALLBACK
+        value: "true"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FRONTEND_URL
+        value: https://ai-digital-scam-prevention-platform.pages.dev
+      - key: BACKEND_CORS_ORIGINS
+        value: https://ai-digital-scam-prevention-platform.pages.dev
+      - key: DATABASE_URL
+        fromDatabase:
+          name: digital-scam-prevention-db
+          property: connectionString
+
+databases:
+  - name: digital-scam-prevention-db
+    databaseName: digital_scam_prevention_db
+    plan: free

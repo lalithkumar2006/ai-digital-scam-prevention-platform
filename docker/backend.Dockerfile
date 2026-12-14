@@ -19,5 +19,7 @@ COPY excel_integration /app/excel_integration
 WORKDIR /app/backend
 ENV PYTHONPATH=/app:/app/backend
 
+RUN python /app/ml_models/training/train_all.py
+
 EXPOSE 8000
-CMD ["sh", "-c", "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"]
+CMD ["sh", "-c", "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]

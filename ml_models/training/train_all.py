@@ -201,9 +201,14 @@ def train_domain(domain: str, dataset_path: Path, dataset_source: str) -> List[D
 
 def train_all(force_rebuild_datasets: bool = False) -> Dict[str, Any]:
     manifest_file = PROCESSED_DIR / "manifest.json"
+    manifest: Dict[str, Any] | None = None
     if manifest_file.exists() and not force_rebuild_datasets:
-        manifest = json.loads(manifest_file.read_text(encoding="utf-8"))
-    else:
+        candidate = json.loads(manifest_file.read_text(encoding="utf-8"))
+        if candidate and all((PROCESSED_DIR / f"{d}_dataset.csv").exists() for d in candidate):
+            for domain, info in candidate.items():
+                info["path"] = str(PROCESSED_DIR / f"{domain}_dataset.csv")
+            manifest = candidate
+    if manifest is None:
         manifest = build_all_datasets()
     all_evaluations: List[Dict[str, Any]] = []
     for domain, info in manifest.items():

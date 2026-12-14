@@ -18,6 +18,18 @@ export default defineConfig({
       },
     },
   },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          vendor_react: ['react', 'react-dom', 'react-router-dom'],
+          vendor_charts: ['recharts'],
+          vendor_motion: ['framer-motion'],
+          vendor_forms: ['react-hook-form', '@hookform/resolvers', 'zod', 'axios', 'lucide-react'],
+        },
+      },
+    },
+  },
   test: {
     environment: 'jsdom',
     setupFiles: ['./src/test/setup.ts'],

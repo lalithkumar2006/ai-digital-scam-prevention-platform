@@ -1,0 +1,37 @@
+{
+  "url": {
+    "path": "C:\\Users\\Lalith Kumar\\Desktop\\PROJECT\\Final_year\\datasets\\processed\\url_dataset.csv",
+    "source": "OpenPhish + Benign Top Domains",
+    "total_samples": 600,
+    "malicious_samples": 300,
+    "benign_samples": 300
+  },
+  "sms": {
+    "path": "C:\\Users\\Lalith Kumar\\Desktop\\PROJECT\\Final_year\\datasets\\processed\\sms_dataset.csv",
+    "source": "UCI SMS Spam Collection (Public Repository)",
+    "total_samples": 5160,
+    "malicious_samples": 642,
+    "benign_samples": 4518
+  },
+  "email": {
+    "path": "C:\\Users\\Lalith Kumar\\Desktop\\PROJECT\\Final_year\\datasets\\processed\\email_dataset.csv",
+    "source": "SpamAssassin Public Corpus (easy_ham + spam)",
+    "total_samples": 1000,
+    "malicious_samples": 500,
+    "benign_samples": 500
+  },
+  "job": {
+    "path": "C:\\Users\\Lalith Kumar\\Desktop\\PROJECT\\Final_year\\datasets\\processed\\job_dataset.csv",
+    "source": "Curated Fake Job Offer & Authentic Recruitment Corpus",
+    "total_samples": 560,
+    "malicious_samples": 280,
+    "benign_samples": 280
+  },
+  "investment": {
+    "path": "C:\\Users\\Lalith Kumar\\Desktop\\PROJECT\\Final_year\\datasets\\processed\\investment_dataset.csv",
+    "source": "Curated Investment Scam & Financial Disclosure Corpus",
+    "total_samples": 560,
+    "malicious_samples": 280,
+    "benign_samples": 280
+  }
+}

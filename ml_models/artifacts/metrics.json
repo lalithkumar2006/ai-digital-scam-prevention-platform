@@ -1,0 +1,411 @@
+{
+  "generated_at": "2026-12-14T14:18:30.816764+00:00",
+  "xgboost_available": true,
+  "evaluations": [
+    {
+      "domain": "url",
+      "model_name": "LogisticRegression",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/url_logisticregression_v1.0.0.joblib",
+      "dataset_name": "OpenPhish + Benign Top Domains",
+      "sample_count": 600,
+      "test_sample_count": 120,
+      "accuracy": 0.9667,
+      "precision_score": 1.0,
+      "recall_score": 0.9333,
+      "f1_score": 0.9655,
+      "roc_auc": 0.9989,
+      "pr_auc": 0.999,
+      "confusion_matrix": [
+        [
+          60,
+          0
+        ],
+        [
+          4,
+          56
+        ]
+      ],
+      "is_active": false,
+      "evaluated_at": "2026-12-14T14:18:15.519474+00:00"
+    },
+    {
+      "domain": "url",
+      "model_name": "RandomForest",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/url_randomforest_v1.0.0.joblib",
+      "dataset_name": "OpenPhish + Benign Top Domains",
+      "sample_count": 600,
+      "test_sample_count": 120,
+      "accuracy": 0.975,
+      "precision_score": 0.9672,
+      "recall_score": 0.9833,
+      "f1_score": 0.9752,
+      "roc_auc": 0.9964,
+      "pr_auc": 0.9963,
+      "confusion_matrix": [
+        [
+          58,
+          2
+        ],
+        [
+          1,
+          59
+        ]
+      ],
+      "is_active": false,
+      "evaluated_at": "2026-12-14T14:18:16.392574+00:00"
+    },
+    {
+      "domain": "url",
+      "model_name": "XGBoost",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/url_xgboost_v1.0.0.joblib",
+      "dataset_name": "OpenPhish + Benign Top Domains",
+      "sample_count": 600,
+      "test_sample_count": 120,
+      "accuracy": 0.9917,
+      "precision_score": 0.9836,
+      "recall_score": 1.0,
+      "f1_score": 0.9917,
+      "roc_auc": 0.9989,
+      "pr_auc": 0.9989,
+      "confusion_matrix": [
+        [
+          59,
+          1
+        ],
+        [
+          0,
+          60
+        ]
+      ],
+      "is_active": true,
+      "evaluated_at": "2026-12-14T14:18:16.992645+00:00"
+    },
+    {
+      "domain": "sms",
+      "model_name": "LogisticRegression",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/sms_logisticregression_v1.0.0.joblib",
+      "dataset_name": "UCI SMS Spam Collection (Public Repository)",
+      "sample_count": 5160,
+      "test_sample_count": 1032,
+      "accuracy": 0.9719,
+      "precision_score": 0.9901,
+      "recall_score": 0.7812,
+      "f1_score": 0.8734,
+      "roc_auc": 0.9909,
+      "pr_auc": 0.9751,
+      "confusion_matrix": [
+        [
+          903,
+          1
+        ],
+        [
+          28,
+          100
+        ]
+      ],
+      "is_active": true,
+      "evaluated_at": "2026-12-14T14:18:17.785214+00:00"
+    },
+    {
+      "domain": "sms",
+      "model_name": "RandomForest",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/sms_randomforest_v1.0.0.joblib",
+      "dataset_name": "UCI SMS Spam Collection (Public Repository)",
+      "sample_count": 5160,
+      "test_sample_count": 1032,
+      "accuracy": 0.9564,
+      "precision_score": 1.0,
+      "recall_score": 0.6484,
+      "f1_score": 0.7867,
+      "roc_auc": 0.9903,
+      "pr_auc": 0.9665,
+      "confusion_matrix": [
+        [
+          904,
+          0
+        ],
+        [
+          45,
+          83
+        ]
+      ],
+      "is_active": false,
+      "evaluated_at": "2026-12-14T14:18:19.829069+00:00"
+    },
+    {
+      "domain": "sms",
+      "model_name": "XGBoost",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/sms_xgboost_v1.0.0.joblib",
+      "dataset_name": "UCI SMS Spam Collection (Public Repository)",
+      "sample_count": 5160,
+      "test_sample_count": 1032,
+      "accuracy": 0.9719,
+      "precision_score": 0.9806,
+      "recall_score": 0.7891,
+      "f1_score": 0.8745,
+      "roc_auc": 0.9849,
+      "pr_auc": 0.9571,
+      "confusion_matrix": [
+        [
+          902,
+          2
+        ],
+        [
+          27,
+          101
+        ]
+      ],
+      "is_active": false,
+      "evaluated_at": "2026-12-14T14:18:22.717566+00:00"
+    },
+    {
+      "domain": "email",
+      "model_name": "LogisticRegression",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/email_logisticregression_v1.0.0.joblib",
+      "dataset_name": "SpamAssassin Public Corpus (easy_ham + spam)",
+      "sample_count": 1000,
+      "test_sample_count": 200,
+      "accuracy": 0.995,
+      "precision_score": 0.9901,
+      "recall_score": 1.0,
+      "f1_score": 0.995,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          99,
+          1
+        ],
+        [
+          0,
+          100
+        ]
+      ],
+      "is_active": false,
+      "evaluated_at": "2026-12-14T14:18:24.031160+00:00"
+    },
+    {
+      "domain": "email",
+      "model_name": "RandomForest",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/email_randomforest_v1.0.0.joblib",
+      "dataset_name": "SpamAssassin Public Corpus (easy_ham + spam)",
+      "sample_count": 1000,
+      "test_sample_count": 200,
+      "accuracy": 1.0,
+      "precision_score": 1.0,
+      "recall_score": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          100,
+          0
+        ],
+        [
+          0,
+          100
+        ]
+      ],
+      "is_active": true,
+      "evaluated_at": "2026-12-14T14:18:25.218907+00:00"
+    },
+    {
+      "domain": "email",
+      "model_name": "XGBoost",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/email_xgboost_v1.0.0.joblib",
+      "dataset_name": "SpamAssassin Public Corpus (easy_ham + spam)",
+      "sample_count": 1000,
+      "test_sample_count": 200,
+      "accuracy": 0.995,
+      "precision_score": 0.9901,
+      "recall_score": 1.0,
+      "f1_score": 0.995,
+      "roc_auc": 0.9999,
+      "pr_auc": 0.9999,
+      "confusion_matrix": [
+        [
+          99,
+          1
+        ],
+        [
+          0,
+          100
+        ]
+      ],
+      "is_active": false,
+      "evaluated_at": "2026-12-14T14:18:27.926113+00:00"
+    },
+    {
+      "domain": "job",
+      "model_name": "LogisticRegression",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/job_logisticregression_v1.0.0.joblib",
+      "dataset_name": "Curated Fake Job Offer & Authentic Recruitment Corpus",
+      "sample_count": 560,
+      "test_sample_count": 112,
+      "accuracy": 1.0,
+      "precision_score": 1.0,
+      "recall_score": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          56,
+          0
+        ],
+        [
+          0,
+          56
+        ]
+      ],
+      "is_active": true,
+      "evaluated_at": "2026-12-14T14:18:28.043422+00:00"
+    },
+    {
+      "domain": "job",
+      "model_name": "RandomForest",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/job_randomforest_v1.0.0.joblib",
+      "dataset_name": "Curated Fake Job Offer & Authentic Recruitment Corpus",
+      "sample_count": 560,
+      "test_sample_count": 112,
+      "accuracy": 1.0,
+      "precision_score": 1.0,
+      "recall_score": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          56,
+          0
+        ],
+        [
+          0,
+          56
+        ]
+      ],
+      "is_active": false,
+      "evaluated_at": "2026-12-14T14:18:28.869516+00:00"
+    },
+    {
+      "domain": "job",
+      "model_name": "XGBoost",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/job_xgboost_v1.0.0.joblib",
+      "dataset_name": "Curated Fake Job Offer & Authentic Recruitment Corpus",
+      "sample_count": 560,
+      "test_sample_count": 112,
+      "accuracy": 1.0,
+      "precision_score": 1.0,
+      "recall_score": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          56,
+          0
+        ],
+        [
+          0,
+          56
+        ]
+      ],
+      "is_active": false,
+      "evaluated_at": "2026-12-14T14:18:29.471825+00:00"
+    },
+    {
+      "domain": "investment",
+      "model_name": "LogisticRegression",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/investment_logisticregression_v1.0.0.joblib",
+      "dataset_name": "Curated Investment Scam & Financial Disclosure Corpus",
+      "sample_count": 560,
+      "test_sample_count": 112,
+      "accuracy": 1.0,
+      "precision_score": 1.0,
+      "recall_score": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          56,
+          0
+        ],
+        [
+          0,
+          56
+        ]
+      ],
+      "is_active": true,
+      "evaluated_at": "2026-12-14T14:18:29.605446+00:00"
+    },
+    {
+      "domain": "investment",
+      "model_name": "RandomForest",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/investment_randomforest_v1.0.0.joblib",
+      "dataset_name": "Curated Investment Scam & Financial Disclosure Corpus",
+      "sample_count": 560,
+      "test_sample_count": 112,
+      "accuracy": 1.0,
+      "precision_score": 1.0,
+      "recall_score": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          56,
+          0
+        ],
+        [
+          0,
+          56
+        ]
+      ],
+      "is_active": false,
+      "evaluated_at": "2026-12-14T14:18:30.473257+00:00"
+    },
+    {
+      "domain": "investment",
+      "model_name": "XGBoost",
+      "version_tag": "v1.0.0",
+      "artifact_path": "ml_models/artifacts/investment_xgboost_v1.0.0.joblib",
+      "dataset_name": "Curated Investment Scam & Financial Disclosure Corpus",
+      "sample_count": 560,
+      "test_sample_count": 112,
+      "accuracy": 1.0,
+      "precision_score": 1.0,
+      "recall_score": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          56,
+          0
+        ],
+        [
+          0,
+          56
+        ]
+      ],
+      "is_active": false,
+      "evaluated_at": "2026-12-14T14:18:30.814751+00:00"
+    }
+  ]
+}

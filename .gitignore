@@ -1,0 +1,55 @@
+# Environments & Secrets (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local generated Excel / DB dumps / raw & trained artifacts
+*.xlsx
+!docs/**/*.xlsx
+*.sqlite
+*.db
+*.sql.gz
+*.dump
+datasets/raw/
+datasets/processed/*.csv
+ml_models/artifacts/*.pkl
+ml_models/artifacts/*.joblib
+ml_models/artifacts/*.h5
+excel_integration/exports/
+tests/test_exports/
+tests/.mplconfig/
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
